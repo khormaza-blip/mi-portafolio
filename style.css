@@ -1,0 +1,385 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#FFF4E6;
+    padding:54px 100px 100px 100px;
+    font-family:'Galdeano', sans-serif;
+    color:#191515;
+}
+
+/* HEADER */
+
+header{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:40px;
+    margin-bottom:100px;
+}
+
+.hero-text{
+    text-align:center;
+}
+
+.hero-text h1{
+    font-family:'Style Script', cursive;
+    font-size:48px;
+    color:#510808;
+    font-weight:400;
+}
+
+.hero-text h2{
+    font-family:'Galdeano', sans-serif;
+    font-size:16px;
+    font-weight:400;
+}
+
+.hero-text p{
+    font-family:'Style Script', cursive;
+    font-size:16px;
+}
+
+nav{
+    display:flex;
+    gap:208px;
+}
+
+nav a{
+    text-decoration:none;
+    color:black;
+    font-family:'EB Garamond', serif;
+    font-size:24px;
+}
+
+nav a:hover{
+    color:#510808;
+}
+
+/* SOBRE MI */
+
+.sobre-mi{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:47px;
+    margin-bottom:100px;
+}
+
+.sobre-mi img{
+    width:313px;
+    height:289px;
+    object-fit:cover;
+    border-radius:12px;
+    box-shadow:0px 4px 4px rgba(0,0,0,0.25);
+}
+
+.sobre-texto{
+    width:658px;
+}
+
+.sobre-texto h2{
+    font-family:'EB Garamond', serif;
+    font-size:32px;
+    color:#143E0C;
+    margin-bottom:40px;
+}
+
+.sobre-texto p{
+    font-size:16px;
+    line-height:1.6;
+}
+
+/* TITULOS */
+
+.titulo-seccion{
+    text-align:center;
+    font-family:'EB Garamond', serif;
+    font-size:32px;
+    color:#143E0C;
+    margin-bottom:80px;
+}
+
+/* PROYECTOS */
+
+#proyectos{
+    width:100%;
+    margin-bottom:100px;
+}
+
+.contenedor-proyectos{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    align-items:stretch;
+    flex-wrap:nowrap;
+}
+
+.card{
+    width:320px;
+    background:#510808;
+    padding:15px;
+    border-radius:20px;
+    color:#ECEBE7;
+    box-shadow:0px 4px 4px rgba(0,0,0,0.25);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+.card h3{
+    font-family:'EB Garamond', serif;
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:15px;
+    line-height:1.5;
+}
+
+/* HABILIDADES */
+
+.habilidades{
+    text-align:center;
+    margin-bottom:100px;
+}
+
+.habilidades ul{
+    list-style:none;
+    font-size:20px;
+    line-height:2;
+}
+
+/* CONTACTO */
+
+footer{
+    text-align:right;
+}
+
+footer p{
+    font-size:20px;
+    line-height:2;
+}
+
+footer a{
+    color:black;
+}
+
+/* ========================= */
+/* RESPONSIVE TABLET */
+/* ========================= */
+
+@media (max-width:1024px){
+
+    body{
+        padding:40px;
+    }
+
+    header{
+        gap:40px;
+        margin-bottom:60px;
+    }
+
+    nav{
+        gap:40px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    nav a{
+        font-size:24px;
+    }
+
+    .hero-text h1{
+        font-size:48px;
+    }
+
+    .hero-text h2,
+    .hero-text p{
+        font-size:16px;
+    }
+
+    .sobre-mi{
+        flex-direction:row;
+        justify-content:center;
+        align-items:flex-start;
+        gap:40px;
+        margin-bottom:60px;
+    }
+
+    .sobre-mi img{
+        width:207px;
+        height:209px;
+        object-fit:cover;
+        box-shadow:0px 4px 4px rgba(0,0,0,0.25);
+    }
+
+    .sobre-texto{
+        max-width:374px;
+        text-align:left;
+    }
+
+    .sobre-texto h2{
+        font-size:24px;
+        margin-bottom:8px;
+    }
+
+    .sobre-texto p{
+        font-size:16px;
+        line-height:1.6;
+    }
+
+    .titulo-seccion{
+        font-size:24px;
+        margin-bottom:40px;
+    }
+
+    .contenedor-proyectos{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:40px;
+    }
+
+    .card{
+        width:282px;
+    }
+
+    .card h3{
+        font-size:24px;
+    }
+
+    .card p{
+        font-size:16px;
+    }
+
+    .habilidades ul{
+        font-size:16px;
+        line-height:1.8;
+        text-align:center;
+    }
+
+    footer{
+        text-align:center;
+    }
+
+    footer p{
+        font-size:16px;
+        line-height:1.8;
+    }
+}
+
+
+/* ========================= */
+/* RESPONSIVE CELULAR */
+/* ========================= */
+
+@media (max-width:768px){
+
+    body{
+        padding:20px;
+    }
+
+    header{
+        gap:25px;
+        margin-bottom:50px;
+    }
+
+    .hero-text h1{
+        font-size:48px;
+    }
+
+    .hero-text h2{
+        font-size:16px;
+    }
+
+    .hero-text p{
+        font-size:16px;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+        align-items:center;
+    }
+
+    nav a{
+        font-size:24px;
+    }
+
+    .sobre-mi{
+        flex-direction:column;
+        gap:25px;
+        margin-bottom:60px;
+    }
+
+    .sobre-mi img{
+        width:100%;
+        max-width:320px;
+        height:auto;
+        box-shadow:0px 4px 4px rgba(0,0,0,0.25);
+    }
+
+    .sobre-texto{
+        max-width:100%;
+        text-align:center;
+    }
+
+    .sobre-texto h2{
+        font-size:24px;
+        margin-bottom:10px;
+    }
+
+    .sobre-texto p{
+        font-size:16px;
+        line-height:1.7;
+    }
+
+    .titulo-seccion{
+        font-size:24px;
+        margin-bottom:30px;
+    }
+
+    .contenedor-proyectos{
+        flex-direction:column;
+        align-items:center;
+        gap:40px;
+    }
+
+    .card{
+        width:282px;
+        box-shadow:0px 4px 4px rgba(0,0,0,0.25);
+    }
+
+    .card h3{
+        font-size:24px;
+    }
+
+    .card p{
+        font-size:16px;
+    }
+
+    .habilidades ul{
+        font-size:16px;
+        line-height:1.8;
+    }
+
+    footer{
+        text-align:center;
+    }
+
+    footer p{
+        font-size:16px;
+        line-height:1.8;
+    }
+}
